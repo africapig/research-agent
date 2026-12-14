@@ -1,0 +1,12 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.sqlite
+*.sqlite-*
+*.db
+.DS_Store
+smoke_test_log.txt
+chats_meta.json

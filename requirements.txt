@@ -1,0 +1,23 @@
+# Core
+langgraph>=1.0
+langchain>=1.0
+langchain-core>=1.0
+langgraph-checkpoint-sqlite>=3.0   # optional: --persist (memory survives restarts)
+
+# LLM providers (keep the one you use; init_chat_model picks it from MODEL)
+langchain-openai>=1.0
+langchain-anthropic>=1.0
+langchain-google-genai>=4.0
+
+# Tools
+langchain-tavily>=0.2      # Tavily web search (optional key)
+ddgs>=9.0                  # DuckDuckGo fallback (no key needed)
+rank-bm25>=0.2             # keyword search over the local knowledge base
+
+# Web UI (optional: app.py / ui.bat)
+streamlit>=1.40
+
+# Utilities
+pydantic>=2.0
+python-dotenv>=1.0
+pytest>=8.0
